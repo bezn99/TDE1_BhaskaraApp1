@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BhaskaraApp1.MainPage"
+             Title="Calculadora de Fórmula de Bhaskara">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+
+            <Image Source="bhaskaraf.png"/>
+
+            <Label Text="Calculadora de Bhaskara"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Coeficiente A (quadrático)" />
+            <Entry x:Name="EntryA"
+                   Placeholder="Ex: 1"
+                   Keyboard="Numeric" />
+
+            <Label Text="Coeficiente B (linear)" />
+            <Entry x:Name="EntryB"
+                   Placeholder="Ex: -5"
+                   Keyboard="Numeric" />
+
+            <Label Text="Coeficiente C (constante)" />
+            <Entry x:Name="EntryC"
+                   Placeholder="Ex: 6"
+                   Keyboard="Numeric" />
+
+            <Button Text="Calcular Raízes"
+                    Clicked="OnCalcularRaizesClicked"
+                    BackgroundColor="#512BD4"
+                    TextColor="White"
+                    CornerRadius="8"
+                    Margin="0,10,0,0" />
+
+            <BoxView HeightRequest="1" Color="LightGray" Margin="0,10" />
+
+            <Label x:Name="LabelDelta"
+                   Text="Δ (Delta): -"
+                   FontAttributes="Bold" />
+
+            <Label x:Name="LabelResultado"
+                   Text=""
+                   FontSize="16" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
